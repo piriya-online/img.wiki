@@ -9,6 +9,9 @@
 <img src="img/02.png" width="827" />
 แล้วกรอก Password
 
+***
+
+
 3. การ Upload รูปสินค้า ให้เข้าไปที่ Folder **product**
 <img src="img/03.png" width="827" />
 
